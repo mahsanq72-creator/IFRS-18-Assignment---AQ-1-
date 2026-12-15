@@ -78,7 +78,7 @@ Every item of income and expense is classified into one of five categories [IFRS
 | Operating | The **residual**: anything not in the other categories | IFRS 18.52 |
 | Investing | (a) associates, joint ventures, unconsolidated subsidiaries; (b) cash and cash equivalents; (c) other assets earning an independent return | IFRS 18.53–54 |
 | Financing | Liabilities that only raise finance (e.g. bank loans); interest on other liabilities such as leases | IFRS 18.59–61 |
-| Income taxes | Tax expense under IAS 12 | IFRS 18.67 |
+| Income taxes | Tax expense or income under IAS 12, plus related exchange differences | IFRS 18.67 |
 | Discontinued operations | As required by IFRS 5 | IFRS 18.68 |
 
 Entities whose main business is investing or financing customers classify some of these items as operating [IFRS 18.49–50]. Saher is a distributor, so the standard categories apply. Exchange differences follow the category of the item that caused them [IFRS 18.B65], with operating as the fallback where allocation involves undue cost or effort [IFRS 18.B68].
@@ -97,25 +97,27 @@ An MPM is a subtotal of income and expenses that meets three conditions [IFRS 18
 
 Such subtotals are presumed to be MPMs unless that presumption is rebutted [IFRS 18.119–120]. **Not** MPMs are, for example, gross profit and **operating profit before depreciation, amortisation and IAS 36 impairments** [IFRS 18.118(b)].
 
-**All** MPMs are disclosed together in **one note** [IFRS 18.122]. For each MPM, the note gives:
+**All** MPMs are disclosed together in **one note**, which states that they are not necessarily comparable with other entities' measures [IFRS 18.122]. For each MPM, the note gives:
 
-- a description and the calculation
+- a description, including why it is useful, and the calculation [IFRS 18.123(a)]
 - a reconciliation to the most directly comparable subtotal
-- the **income tax** and **non-controlling interest (NCI)** effect of each reconciling item [IFRS 18.123]
+- the **income tax** and **non-controlling interest (NCI)** effect of each reconciling item, and how the tax effect was determined [IFRS 18.123]
 
-The tax effect may use the statutory rate, a reasonable pro rata allocation, or another more appropriate method [IFRS 18.B141]. MPM disclosures are also required in **interim reports** [IAS 34.16A(m)].
+The tax effect may use any B141 method [IFRS 18.B141]. MPM disclosures are also required in **interim reports** [IAS 34.16A(m)].
 
 ### 4.4 Grouping and splitting information
 
 Similar items are grouped and dissimilar items split, material information must not be obscured, labels must be faithful, and offsetting is restricted [IFRS 18.41–45].
 
-Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost of sales shown separately [IFRS 18.82]. It must then disclose in one note the totals, and the line items containing them, of [IFRS 18.83]:
+Saher may keep presenting expenses **by function**, with cost of sales shown separately [IFRS 18.78–82]. It must then disclose in one note the totals, and the line items containing them, of [IFRS 18.83]:
 
 - depreciation (known: **280**)
 - amortisation (known: **20**)
 - employee benefits (known: **1,150**)
-- **IAS 36 impairment losses** (not given in the brief, so not assumed nil)
-- inventory write-downs (known: **45**)
+- IAS 36 impairment losses **and reversals** (not given, so not assumed nil)
+- inventory write-downs (known: **45**) **and reversals** (not given)
+
+Line items outside the operating category that include these amounts must also be listed [IFRS 18.83(b)(ii)].
 
 ### 4.5 Related changes to IAS 7
 
@@ -158,7 +160,7 @@ These amendments apply when IFRS 18 is first applied [IAS 7.64]:
 - **Deposits and T-bills:** whether they are cash equivalents (53(b)) or other independent-return assets (53(c)), Saher has no specified main business activity, so the income is investing in both cases. The instrument split is still needed for the notes.
 - **WPPF and WWF:** operating is the **proposed** classification, approved by the brief's author. It still requires an IAS 12 assessment of whether WWF, a profit-based levy, is an income tax [IFRS 18.67], and agreement with the auditors.
 - **Exchange loss:** operating **only if** the supplier payable is confirmed as an ordinary trade payable without a significant financing element. Otherwise IFRS 18.B67 judgement applies.
-- **Allocation:** every line appears once, and the split lines are fully allocated. Other income: 100 + 30 + 140 + 40 = 310. Other expenses: 70 + 25 = 95.
+- **Allocation:** each line appears once; 100 + 30 + 140 + 40 = 310 and 70 + 25 = 95.
 
 ### 5.2 Restated statement of profit or loss (FY2026, illustrative)
 
@@ -188,7 +190,10 @@ These amendments apply when IFRS 18 is first applied [IAS 7.64]:
 
 | IAS 1 line | IAS 1 | Change | IFRS 18 |
 |---|---|---|---|
-| Revenue, cost of sales, distribution, administrative | as presented | none | unchanged |
+| Revenue | 18,000 | none | 18,000 |
+| Cost of sales | (14,400) | none | (14,400) |
+| Distribution costs | (1,350) | none | (1,350) |
+| Administrative expenses | (620) | none | (620) |
 | Other income | 310 | (140) and (40) moved to investing | Other operating income 130 |
 | Other expenses | (95) | none | Other operating expenses (95) |
 | "Operating profit" | 1,845 | (180) | Operating profit 1,665 |
@@ -198,6 +203,7 @@ These amendments apply when IFRS 18 is first applied [IAS 7.64]:
 | Profit before financing and income taxes | – | new subtotal | 1,920 |
 | Finance costs | (410) | split into two financing lines | (350) and (60) |
 | Profit before taxation | 1,510 | none | 1,510 |
+| Taxation | (450) | none | (450) |
 | Profit for the year | 1,060 | none | 1,060 |
 
 ---
@@ -213,7 +219,7 @@ Saher's EBITDA today is its own operating profit plus depreciation and amortisat
 | A. Rebase on IFRS 18 operating profit | 1,665 + 300 | **1,965 (provisional)** | Not an MPM **only if** it exactly equals the 118(b) subtotal, which also adds back IAS 36 impairments [IFRS 18.118(b)]. No impairment amount is given, so 1,965 is provisional. |
 | B. Keep the old definition | 1,665 + 300 + 140 + 40 | **2,145** | A different, publicly used measure not listed in paragraph 118, so it is **presumed an MPM** unless rebutted [IFRS 18.117, 119]. It must go in the MPM note [IFRS 18.122–123]. |
 
-Option B reconciliation for the MPM note (tax at the illustrative 29.8% [IFRS 18.B141]):
+Option B reconciliation for the MPM note (tax at the illustrative 29.8% [IFRS 18.B141]; **provisional** until IAS 36 impairments are confirmed):
 
 | Reconciling item | Amount | Tax effect | NCI effect |
 |---|---|---|---|
@@ -233,7 +239,7 @@ Finance costs are **410** under both bases, so the minimum EBITDA is 4 × 410 = 
 
 **On this illustrative accounting basis only**, the covenant is still met, but headroom falls by about 36% (180 ÷ 505). An EBITDA fall above 325, or a finance cost rise above about 81 (325 ÷ 4), would breach it.
 
-**The contractual test depends on the loan agreement's definitions.** If they use figures "as reported", the new subtotal may flow into the test. If they are fixed to the standards at signing ("frozen GAAP"), the test may not change.
+**The contractual test depends on the loan agreement's definitions**: "as reported" figures would pass the change through; "frozen GAAP" definitions may not.
 
 ---
 
@@ -253,7 +259,6 @@ No tax rate for the gain is given. The paper uses Saher's **effective rate** (45
 | NCI effect | nil if Saher has no NCI (not stated in brief) |
 | **Adjusted profit after tax** | **1,038.9** |
 
-**Quarterly reports** need MPM disclosures [IAS 34.16A(m)] and the new headings and subtotals [IFRS 18.C4] from the quarter ending 30 September 2027.
 
 ---
 
@@ -267,7 +272,7 @@ No tax rate for the gain is given. The paper uses Saher's **effective rate** (45
 | Dividends received 40 | Operating | Investing [IAS 7.34A] |
 | Dividends paid 300 | Financing | Financing [IAS 7.33A] |
 
-Operating cash flow **rises by 220** (395 − 135 − 40). Investing inflows rise by 175 and financing outflows by 395. Total cash movement is unchanged.
+Operating cash flow **rises by 220** (395 − 135 − 40); total cash movement is unchanged.
 
 ---
 
