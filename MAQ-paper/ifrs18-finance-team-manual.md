@@ -65,7 +65,10 @@ IFRS 18 applies to annual periods beginning on or after **1 January 2027**. Earl
 | SECP (primary) | The official notifications page lists "SRO 2444 of 2025 – Adoption of IFRS 18 and IFRS 19", posted 18 December 2025. | SECP notifications page |
 | KPMG (secondary) | S.R.O. 2444(I)/2025 is dated 12 December 2025. It substitutes IFRS 18 for IAS 1 in S.R.O. 633(I)/2014 for annual periods beginning on or after 1 January 2027. | KPMG, Accounting newsletter Q4 2025, p. 12 |
 
-The notification is located on SECP's site, but its PDF text was not inspected. Whether the S.R.O. permits early adoption is unconfirmed.
+The notification is located on SECP's site, but its PDF text was not inspected by the author of this manual (see Procedure 1).
+
+- **Early adoption:** IFRS 18 permits it [IFRS 18.C1]. KPMG's summary of the S.R.O. does not mention it [KPMG, p. 12]. Do not assume early adoption is allowed in Pakistan until the S.R.O. text confirms it.
+- **IFRS 19:** the same S.R.O. allows IFRS 19 only for eligible unlisted subsidiaries without public accountability [KPMG, p. 12]. Saher is listed, so IFRS 18 is its presentation standard.
 
 **Procedure 1: confirm the regulatory basis**
 
@@ -122,7 +125,7 @@ The notification is located on SECP's site, but its PDF text was not inspected. 
 | Operating | The residual: anything not in the other categories | IFRS 18.52 |
 | Investing | (a) associates, joint ventures, unconsolidated subsidiaries; (b) cash and cash equivalents; (c) other assets earning an independent return | IFRS 18.53–54 |
 | Financing | Liabilities that only raise finance; interest on other liabilities such as leases | IFRS 18.59–61 |
-| Income taxes | Tax expense under IAS 12 | IFRS 18.67 |
+| Income taxes | Tax expense or income under IAS 12, plus related exchange differences | IFRS 18.67 |
 | Discontinued operations | As required by IFRS 5 | IFRS 18.68 |
 
 Every item is classified into one category [IFRS 18.47]. Saher is a distributor with no specified main business activity of investing or financing customers, so the special rules in IFRS 18.49–50 do not apply. Exchange differences follow the category of the item that caused them [IFRS 18.B65], with operating as the fallback where allocation involves undue cost or effort [IFRS 18.B68].
@@ -209,7 +212,10 @@ Present **operating profit or loss**, **profit or loss before financing and inco
 
 | IAS 1 line | IAS 1 | Change | IFRS 18 |
 |---|---|---|---|
-| Revenue, cost of sales, distribution, administrative | as presented | none | unchanged |
+| Revenue | 18,000 | none | 18,000 (operating) |
+| Cost of sales | (14,400) | none | (14,400) (operating) |
+| Distribution costs | (1,350) | none | (1,350) (operating) |
+| Administrative expenses | (620) | none | (620) (operating) |
 | Other income | 310 | (140) and (40) moved to investing | Other operating income 130 |
 | Other expenses | (95) | none | Other operating expenses (95) |
 | "Operating profit" | 1,845 | (180) | Operating profit 1,665 |
@@ -219,9 +225,10 @@ Present **operating profit or loss**, **profit or loss before financing and inco
 | Profit before financing and income taxes | – | new subtotal | 1,920 |
 | Finance costs | (410) | split into two financing lines | (350) and (60) |
 | Profit before taxation | 1,510 | none | 1,510 |
+| Taxation | (450) | none | (450) (income taxes) |
 | Profit for the year | 1,060 | none | 1,060 |
 
-The 180 fall in operating profit comes **only** from bank and T-bill income (140) and dividends (40). The associate (75) was already below operating profit.
+Every IAS 1 line appears in its own row, as IFRS 18.C3 requires. The 180 fall in operating profit comes **only** from bank and T-bill income (140) and dividends (40). The associate (75) was already below operating profit.
 
 **Procedure 4: prepare the statement and reconciliation**
 
@@ -244,7 +251,14 @@ The 180 fall in operating profit comes **only** from bank and T-bill income (140
 
 An MPM is a subtotal of income and expenses that is used in public communications, shows management's view of performance, and is not listed in paragraph 118 or otherwise required [IFRS 18.117]. Such subtotals are presumed to be MPMs unless the presumption is rebutted [IFRS 18.119–120].
 
-Operating profit before depreciation, amortisation and IAS 36 impairments is **not** an MPM [IFRS 18.118(b)]. **All** MPMs go in **one note** [IFRS 18.122]. For each MPM, the note gives a description, the calculation, a reconciliation to the most directly comparable subtotal, and the tax and non-controlling interest (NCI) effect of each reconciling item [IFRS 18.123]. The tax effect may use the statutory rate, a reasonable pro rata allocation, or another more appropriate method [IFRS 18.B141].
+Operating profit before depreciation, amortisation and IAS 36 impairments is **not** an MPM [IFRS 18.118(b)]. **All** MPMs go in **one note** [IFRS 18.122]. The note states that MPMs give management's view of an aspect of performance and are not necessarily comparable with similarly labelled measures of other entities [IFRS 18.122]. For each MPM, it gives:
+
+- a description of what the measure communicates and **why management considers it useful** [IFRS 18.123(a)]
+- the calculation and a reconciliation to the most directly comparable subtotal [IFRS 18.123]
+- the tax and non-controlling interest (NCI) effect of each reconciling item [IFRS 18.123]
+- **how the tax effect was determined** [IFRS 18.123(e)]
+
+If an MPM is changed, added or stopped, explain why and restate comparatives unless impracticable [IFRS 18.124–125]. The tax effect may use the statutory rate, a reasonable pro rata allocation, or another more appropriate method [IFRS 18.B141].
 
 ### 5.2 EBITDA
 
@@ -253,7 +267,7 @@ Operating profit before depreciation, amortisation and IAS 36 impairments is **n
 | A. Rebase on IFRS 18 operating profit | 1,665 + 300 | **1,965 (provisional)** | Not an MPM **only if** it exactly equals the 118(b) subtotal, which also adds back IAS 36 impairments [IFRS 18.118(b)]. No impairment amount is given, so 1,965 is provisional. |
 | B. Keep the old definition | 1,665 + 300 + 140 + 40 | **2,145** | Presumed an MPM unless rebutted [IFRS 18.117, 119], so it goes in the MPM note [IFRS 18.122–123]. |
 
-Option B reconciliation, with tax at the illustrative 29.8% [IFRS 18.B141]:
+Option B reconciliation, with tax at the illustrative 29.8% [IFRS 18.B141]. It is **provisional**: if IAS 36 impairments exist, the 118(b) starting subtotal and the reconciling items change.
 
 | Reconciling item | Amount | Tax effect | NCI effect |
 |---|---|---|---|
@@ -290,17 +304,22 @@ This measure is not a paragraph 118 subtotal, so it is an MPM [IFRS 18.117]. The
 - **Owner:** Preparer; Reviewer checks; CFO chooses the EBITDA option
 - **Do:** List the measures, prepare the single MPM note, and test the covenant.
 - **How:**
-  1. Collect every subtotal used in investor briefings, the annual report and announcements.
+  1. Collect every subtotal used in public communications [IFRS 18.B119]:
+     - **include** management commentary, press releases and investor presentations
+     - **exclude** oral communications, their written transcripts and social media posts
+     - inspect the actual documents rather than assuming every investor discussion qualifies
   2. Test each one against IFRS 18.117–118 and record the result.
   3. Record the CFO's choice of EBITDA option (A or B).
   4. Confirm IAS 36 impairments, the tax method and the NCI position.
-  5. Prepare the reconciliations above with FY2027 figures.
+  5. Prepare the reconciliations above with FY2027 figures. Draft the comparability statement [IFRS 18.122], the usefulness explanation for each MPM [IFRS 18.123(a)] and the tax method description [IFRS 18.123(e)].
   6. Recalculate the covenant using the loan agreement's own definitions.
+  7. For any MPM change, addition or cessation, document the reason and the effect, and restate comparatives unless impracticable [IFRS 18.124–125].
 - **Keep:**
   - WP-05: MPM inventory, note and tax working
   - WP-06: covenant calculation, with a loan agreement extract
 - **Review:**
-  - Every briefing measure is either listed in 118 or included in the note.
+  - Every public-communication measure is either listed in 118 or included in the note.
+  - The note has the comparability statement, the usefulness explanation and the tax method.
   - The reconciliations tie.
   - The covenant uses the contractual definitions.
 
@@ -314,11 +333,11 @@ Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost 
 
 | Nature | Amount | Line item(s) | Status |
 |---|---|---|---|
-| Depreciation | 280 | Distribution costs (vehicles); others to be confirmed | Line split to confirm |
+| Depreciation | 280 | Includes vehicle depreciation in distribution costs (amount not given); the full 280 must be allocated across function lines | **To obtain** |
 | Amortisation | 20 | Administrative expenses (software) | Known |
 | Employee benefits | 1,150 | Split by function not given | **To obtain** |
-| IAS 36 impairment losses | not given | – | **To obtain; not assumed nil** |
-| Inventory write-downs | 45 | Cost of sales | Known |
+| IAS 36 impairment losses **and reversals** | not given | – | **To obtain; not assumed nil** |
+| Inventory write-downs **and reversals** | 45 (write-downs; reversals not given) | Cost of sales | Reversals to obtain |
 
 **Procedure 6: build the expenses-by-nature note**
 
@@ -327,12 +346,14 @@ Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost 
 - **How:**
   1. Tag payroll, depreciation, amortisation, impairment and write-down accounts by function.
   2. Obtain the employee benefits split from payroll.
-  3. Confirm any IAS 36 impairments.
-  4. Review the "other" lines for material items needing separate presentation.
+  3. Confirm IAS 36 impairment losses and reversals, and inventory write-down reversals, from the IAS 36 and IAS 2 records rather than only from expense accounts [IFRS 18.83(a)(iv)–(v)].
+  4. List any line items **outside** the operating category that also include these amounts [IFRS 18.83(b)(ii)].
+  5. Review the "other" lines for material items needing separate presentation.
 - **Keep:** WP-07, the nature-by-function schedule and payroll extract.
 - **Review:**
   - Totals agree to the ledger.
   - No material item is hidden in "other".
+  - Reversals and non-operating line items are covered.
 
 ---
 
@@ -431,9 +452,9 @@ Obtaining the S.R.O. text (WP-01) should be done straight away.
 | 6 | Profit before taxation and profit for the year unchanged | ☐ |
 | 7 | C3 line-by-line reconciliation complete | ☐ |
 | 8 | EBITDA option chosen; IAS 36 impairments confirmed | ☐ |
-| 9 | MPM note prepared, with tax method and NCI position (WP-05) | ☐ |
+| 9 | Single MPM note: comparability statement, usefulness, tax method and NCI (WP-05) | ☐ |
 | 10 | Covenant recalculated on contractual definitions (WP-06) | ☐ |
-| 11 | Expenses-by-nature note, including the employee benefits split (WP-07) | ☐ |
+| 11 | Expenses-by-nature note: depreciation and employee benefits split, reversals, non-operating lines (WP-07) | ☐ |
 | 12 | Cash flow statement restated; vehicle gain deducted; net cash change unchanged (WP-08) | ☐ |
 | 13 | FY2028 quarterly templates and C5 reconciliations (WP-09) | ☐ |
 | 14 | Audit committee and investors briefed on the change in operating profit | ☐ |
@@ -461,10 +482,10 @@ Obtaining the S.R.O. text (WP-01) should be done straight away.
 
 ## Could not verify
 
-1. **S.R.O. 2444(I)/2025 text:** located on SECP's official page, but the PDF text was not inspected. Its date relies on KPMG, p. 12.
+1. **S.R.O. 2444(I)/2025 text:** located on SECP's official page, but the PDF was not opened by this manual's author. Its date relies on KPMG, p. 12. An independent reviewer reported inspecting the PDF; confirm in WP-01.
 2. **Early adoption in Pakistan:** permitted by IFRS 18.C1, but not confirmed for the S.R.O.
 3. **Loan agreement definitions** of EBITDA and finance costs.
-4. **IAS 36 impairment amount**, which affects the 118(b) subtotal and the IFRS 18.83 note.
+4. **IAS 36 impairment losses and reversals, and inventory write-down reversals**, which affects the 118(b) subtotal and the IFRS 18.83 note.
 5. **Tax allocation:** 29.8% is illustrative, and its B141 reasonableness is unconfirmed.
 6. **NCI position:** not stated in the brief.
 7. **WPPF/WWF:** the factual basis and the IAS 12 assessment of WWF.
@@ -477,7 +498,7 @@ Obtaining the S.R.O. text (WP-01) should be done straight away.
 ## References
 
 1. IFRS Foundation. *IFRS 18 Presentation and Disclosure in Financial Statements* (web page). Accessed 15 December 2026. https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
-2. IASB. *IFRS 18*, with appendices and consequential amendments (IAS 7, IAS 34). Text in Council of the EU document ST 14098/25 ADD 1, 15 October 2025. https://data.consilium.europa.eu/doc/document/ST-14098-2025-ADD-1/en/pdf. *Approved source (brief, source 5).*
+2. IASB. *IFRS 18*, with appendices and consequential amendments (IAS 7, IAS 34). Text in Council of the EU document ST 14098/25 ADD 1, 15 October 2025. https://data.consilium.europa.eu/doc/document/ST-14098-2025-ADD-1/en/pdf. *Source 5 in the manual brief; approved by the brief's author on 15 December 2026 and used in the paper.*
 3. Securities and Exchange Commission of Pakistan. *Notifications*: "SRO 2444 of 2025 – Adoption of IFRS 18 and IFRS 19", posted 18 December 2025. https://www.secp.gov.pk/laws/notifications/
 4. Institute of Chartered Accountants of Pakistan. *Reports of the Boards 2025* (2025), pp. 162–163. https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 5. KPMG Pakistan. *Accounting newsletter Q4 2025*, January 2026, p. 12. https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf
