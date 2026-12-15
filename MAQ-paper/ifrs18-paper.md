@@ -1,7 +1,7 @@
 # IFRS 18 and Saher Distributors Limited: What Changes and What the CFO Should Do
 
-**To:** Chief Financial Officer, Saher Distributors Limited
-**Subject:** Transition from IAS 1 to IFRS 18 *Presentation and Disclosure in Financial Statements*
+**To:** Chief Financial Officer, Saher Distributors Limited\
+**Subject:** Transition from IAS 1 to IFRS 18 *Presentation and Disclosure in Financial Statements*\
 **Status:** Final draft for review
 
 > Saher is fictional. Figures are Rs million, from the brief; FY2026 figures **illustrate** the method.
@@ -90,6 +90,7 @@ Saher must present **operating profit or loss**, **profit or loss before financi
 ### 4.3 Management-defined performance measures
 
 An MPM is a subtotal of income and expenses that meets three conditions [IFRS 18.117]:
+
 - it is used in public communications
 - it shows management's view of performance
 - it is not listed in paragraph 118 or otherwise required
@@ -97,6 +98,7 @@ An MPM is a subtotal of income and expenses that meets three conditions [IFRS 18
 Such subtotals are presumed to be MPMs unless that presumption is rebutted [IFRS 18.119–120]. **Not** MPMs are, for example, gross profit and **operating profit before depreciation, amortisation and IAS 36 impairments** [IFRS 18.118(b)].
 
 **All** MPMs are disclosed together in **one note** [IFRS 18.122]. For each MPM, the note gives:
+
 - a description and the calculation
 - a reconciliation to the most directly comparable subtotal
 - the **income tax** and **non-controlling interest (NCI)** effect of each reconciling item [IFRS 18.123]
@@ -108,6 +110,7 @@ The tax effect may use the statutory rate, a reasonable pro rata allocation, or 
 Similar items are grouped and dissimilar items split, material information must not be obscured, labels must be faithful, and offsetting is restricted [IFRS 18.41–45].
 
 Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost of sales shown separately [IFRS 18.82]. It must then disclose in one note the totals, and the line items containing them, of [IFRS 18.83]:
+
 - depreciation (known: **280**)
 - amortisation (known: **20**)
 - employee benefits (known: **1,150**)
@@ -151,6 +154,7 @@ These amendments apply when IFRS 18 is first applied [IAS 7.64]:
 | Taxation | (450) | Income taxes | IFRS 18.67 | Clear |
 
 **Notes on the matrix:**
+
 - **Deposits and T-bills:** whether they are cash equivalents (53(b)) or other independent-return assets (53(c)), Saher has no specified main business activity, so the income is investing in both cases. The instrument split is still needed for the notes.
 - **WPPF and WWF:** operating is the **proposed** classification, approved by the brief's author. It still requires an IAS 12 assessment of whether WWF, a profit-based levy, is an income tax [IFRS 18.67], and agreement with the auditors.
 - **Exchange loss:** operating **only if** the supplier payable is confirmed as an ordinary trade payable without a significant financing element. Otherwise IFRS 18.B67 judgement applies.
