@@ -17,7 +17,29 @@ Work through Parts 1 to 9 in order. Each procedure has four parts:
 - **Keep:** the working paper or evidence to file
 - **Review:** what the reviewer checks
 
-Part 10 is the checklist and Part 11 is the glossary. Suggested role labels (Preparer, Reviewer, CFO) can be replaced by Saher's own job titles.
+Part 10 is the checklist and Part 11 is the glossary.
+
+**Roles.** Each procedure names an owner:
+
+- **Preparer:** a financial reporting accountant who does the work
+- **Reviewer:** a finance manager who checks it
+- **CFO:** approves judgements
+
+These are suggested labels; Saher can replace them with its own job titles.
+
+**Working paper index**
+
+| WP | Content | Procedure | Owner (prepare / review) |
+|---|---|---|---|
+| WP-01 | S.R.O. text and dates | 1 | Preparer / Reviewer |
+| WP-02 | FY2027 restatement workbook | 2 | Preparer / Reviewer |
+| WP-03 | Classification matrix and J item memos | 3 | Preparer / Reviewer; CFO and auditor sign-off |
+| WP-04 | IFRS 18 statement and C3 reconciliation | 4 | Preparer / Reviewer |
+| WP-05 | MPM inventory, note and tax working | 5 | Preparer / Reviewer; CFO approves EBITDA option |
+| WP-06 | Covenant calculation and loan agreement extract | 5 | Preparer / Reviewer; CFO |
+| WP-07 | Expenses by nature and function | 6 | Preparer / Reviewer |
+| WP-08 | Restated cash flow statement | 7 | Preparer / Reviewer |
+| WP-09 | Quarterly restatements and C5 reconciliations | 8 | Preparer / Reviewer |
 
 ---
 
@@ -47,6 +69,7 @@ The notification is located on SECP's site, but its PDF text was not inspected. 
 
 **Procedure 1: confirm the regulatory basis**
 
+- **Owner:** Preparer; Reviewer checks
 - **Do:** Obtain the S.R.O. text.
 - **How:**
   1. Download the notification from the SECP notifications page, or the Gazette of Pakistan.
@@ -73,6 +96,7 @@ The notification is located on SECP's site, but its PDF text was not inspected. 
 
 **Procedure 2: prepare the restated comparative year (FY2027)**
 
+- **Owner:** Preparer; Reviewer checks
 - **Do:** Produce the FY2027 statement of profit or loss under IFRS 18 and the C3 reconciliation.
 - **How:**
   1. Take the FY2027 IAS 1 trial balance and statement of profit or loss as previously presented.
@@ -130,6 +154,7 @@ Every item is classified into one category [IFRS 18.47]. Saher is a distributor 
 
 **Procedure 3: map the chart of accounts**
 
+- **Owner:** Preparer; Reviewer checks; CFO and auditors sign off J items
 - **Do:** Assign every general ledger account to one IFRS 18 category.
 - **How:**
   1. Export the chart of accounts with FY2027 year-to-date balances.
@@ -200,6 +225,7 @@ The 180 fall in operating profit comes **only** from bank and T-bill income (140
 
 **Procedure 4: prepare the statement and reconciliation**
 
+- **Owner:** Preparer; Reviewer checks
 - **Do:** Produce the IFRS 18 statement of profit or loss and the C3 reconciliation for FY2027.
 - **How:**
   1. Populate the statement in section 4.2 from WP-03 balances.
@@ -261,6 +287,7 @@ This measure is not a paragraph 118 subtotal, so it is an MPM [IFRS 18.117]. The
 
 **Procedure 5: prepare the MPM note and covenant working**
 
+- **Owner:** Preparer; Reviewer checks; CFO chooses the EBITDA option
 - **Do:** List the measures, prepare the single MPM note, and test the covenant.
 - **How:**
   1. Collect every subtotal used in investor briefings, the annual report and announcements.
@@ -283,7 +310,7 @@ This measure is not a paragraph 118 subtotal, so it is an MPM [IFRS 18.117]. The
 
 Group similar items and split dissimilar ones, do not obscure material information, use faithful labels, and do not offset unless permitted [IFRS 18.41–45].
 
-Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost of sales shown separately [IFRS 18.82]. One note must then disclose these totals and the line items that contain them [IFRS 18.83]:
+Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost of sales shown separately [IFRS 18.82]. One note must then disclose these totals and the line items that contain them [IFRS 18.83]. The amounts below are from the brief:
 
 | Nature | Amount | Line item(s) | Status |
 |---|---|---|---|
@@ -295,6 +322,7 @@ Saher may keep presenting expenses **by function** [IFRS 18.78–81], with cost 
 
 **Procedure 6: build the expenses-by-nature note**
 
+- **Owner:** Preparer; Reviewer checks
 - **Do:** Produce the IFRS 18.83 note.
 - **How:**
   1. Tag payroll, depreciation, amortisation, impairment and write-down accounts by function.
@@ -329,14 +357,17 @@ Each item is classified consistently [IAS 7.31], and the former options in IAS 7
 
 **Procedure 7: revise the cash flow statement**
 
+- **Owner:** Preparer; Reviewer checks
 - **Do:** Restate the FY2027 cash flow statement.
 - **How:**
   1. Change the indirect-method starting point to operating profit.
   2. Remove from the reconciliation the investing and financing items that are no longer in operating profit.
-  3. Reclassify interest and dividends as shown above.
-  4. Agree net cash movement to the IAS 1 version.
+  3. Deduct operating income whose cash effect is investing or financing [IAS 7.18(b)(iii)]. For Saher, the **gain on disposal of delivery vehicles (30)** is in operating profit, but the sale proceeds are an investing cash flow.
+  4. Reclassify interest and dividends as shown above.
+  5. Agree net cash movement to the IAS 1 version.
 - **Keep:** WP-08, the restated cash flow statement and movement analysis.
 - **Review:**
+  - The vehicle gain is deducted.
   - The net change in cash is unchanged.
   - The classification follows IAS 7.33A and 34A.
 
@@ -361,6 +392,7 @@ Each item is classified consistently [IAS 7.31], and the former options in IAS 7
 
 **Procedure 8: prepare quarterly reports**
 
+- **Owner:** Preparer; Reviewer checks
 - **Do:** Build the FY2028 interim templates.
 - **How:**
   1. Restate each FY2027 comparative quarter and year-to-date period using WP-03.
@@ -375,13 +407,13 @@ Each item is classified consistently [IAS 7.31], and the former options in IAS 7
 
 ## Part 9. Transition timetable
 
-| By | Task | Working paper |
-|---|---|---|
-| **Now** (December 2026) | Map the chart of accounts; start capturing FY2027 data by category; open the comparative reconciliation working papers | WP-02, WP-03 |
-| 31 January 2027 | Sign off the classification matrix with the auditors; review the loan agreement; CFO chooses the EBITDA definition | WP-03, WP-05, WP-06 |
-| 30 June 2027 | FY2027 data complete by category; confirm IAS 36 impairments, NCI and the employee benefits split | WP-04, WP-07 |
-| 30 September 2027 | First IFRS 18 quarterly report, with C5 reconciliations | WP-09 |
-| 30 June 2028 | First IFRS 18 annual statements, with the FY2027 restatement, MPM note and revised cash flow statement | WP-04 to WP-08 |
+| By | Task | Working paper | Owner |
+|---|---|---|---|
+| **Now** (December 2026) | Map the chart of accounts; start capturing FY2027 data by category; open the comparative reconciliation working papers | WP-02, WP-03 | Preparer |
+| 31 January 2027 | Sign off the classification matrix with the auditors; review the loan agreement; CFO chooses the EBITDA definition | WP-03, WP-05, WP-06 | Reviewer, CFO |
+| 30 June 2027 | FY2027 data complete by category; confirm IAS 36 impairments, NCI and the employee benefits split | WP-04, WP-07 | Preparer, Reviewer |
+| 30 September 2027 | First IFRS 18 quarterly report, with C5 reconciliations | WP-09 | Preparer, Reviewer |
+| 30 June 2028 | First IFRS 18 annual statements, with the FY2027 restatement, MPM note and revised cash flow statement | WP-04 to WP-08 | Preparer, Reviewer, CFO |
 
 Obtaining the S.R.O. text (WP-01) should be done straight away.
 
@@ -402,7 +434,7 @@ Obtaining the S.R.O. text (WP-01) should be done straight away.
 | 9 | MPM note prepared, with tax method and NCI position (WP-05) | ☐ |
 | 10 | Covenant recalculated on contractual definitions (WP-06) | ☐ |
 | 11 | Expenses-by-nature note, including the employee benefits split (WP-07) | ☐ |
-| 12 | Cash flow statement restated; net cash change unchanged (WP-08) | ☐ |
+| 12 | Cash flow statement restated; vehicle gain deducted; net cash change unchanged (WP-08) | ☐ |
 | 13 | FY2028 quarterly templates and C5 reconciliations (WP-09) | ☐ |
 | 14 | Audit committee and investors briefed on the change in operating profit | ☐ |
 
