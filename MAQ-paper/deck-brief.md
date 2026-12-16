@@ -2,7 +2,7 @@
 
 ## 1- Outcome
 
-A .pptx deck of 16 slides for Saher Distributors Limited’s Audit Committee, designed for a 20-minute meeting.
+A .pptx deck of 17 slides for Saher Distributors Limited’s Audit Committee, designed for a 20-minute meeting.
 
 It covers:
 1. What IFRS 18 changes and when it becomes applicable in Pakistan and to Saher.
@@ -64,14 +64,14 @@ Statement of profit or loss for the year ended 30 June 2026, as presented today 
 
 - File name: MAQ-paper/ifrs18-audit-committee-presentation.pptx
 - Type: PowerPoint presentation (.pptx)
-- Length: 12–18 slides; target 16 slides.
+- Length: 12–18 slides; target 17 slides.
 - Presentation style: Professional, concise, boardroom-ready, with clear financial tables, simple charts, transition timelines and decision summaries.
 - Slide content: Avoid lengthy paragraphs. Use key messages, financial comparisons, visual explanations and concise technical references.
 - Source lines: Every slide containing factual, regulatory, accounting or financial information must include a short source line at the bottom, identifying the relevant IFRS paragraph, IAS paragraph, SECP/ICAP reference or Saher brief.
 - Speaker notes: Yes. Include concise speaker notes for each slide, with explanations and suggested talking points. Notes should support a 20-minute presentation and identify where the presenter should emphasise a risk, assumption or committee decision.
 - Last slide: Sources and a separate list of items that could not be verified.
 
-Suggested 16-slide structure
+Suggested 17-slide structure
 
 | Slide | Topic |
 |---|---|
@@ -88,9 +88,10 @@ Suggested 16-slide structure
 | 11 | Loan covenant – Impact on cover and headroom |
 | 12 | Investor communications and Adjusted profit after tax |
 | 13 | IAS 7 – Changes to the cash flow statement |
-| 14 | Key judgements and decisions required from the Audit Committee |
-| 15 | Next steps and implementation timetable |
-| 16 | Sources and items that could not be verified |
+| 14 | Key risks and mitigating actions |
+| 15 | Key judgements and decisions required from the Audit Committee |
+| 16 | Next steps and implementation timetable |
+| 17 | Sources and items that could not be verified |
 
 ## 4- Constraints
 
@@ -122,7 +123,7 @@ Additional presentation constraints:
 ## 5- Pass-or-fail checks
 
 The presentation must satisfy all of the following:
-1. Contains 12–18 slides, with 16 slides as the target.
+1. Contains 12–18 slides, with 17 slides as the target.
 2. Is suitable for a 20-minute Audit Committee meeting.
 3. Covers all five subject areas identified in the outcome.
 4. Every financial figure agrees with the paper and manual.
@@ -137,9 +138,10 @@ The presentation must satisfy all of the following:
 13. The Pakistan S.R.O. warning and other unverified matters are clearly disclosed.
 14. The presentation distinguishes management decisions from matters requiring auditor or regulatory confirmation.
 15. The final slide contains the source list and a separate “Could not verify” section.
-16. Speaker notes are included and support the 20-minute presentation.
-17. Slide 14 lists each committee decision: the classification judgements, the EBITDA option (A or B), the loan agreement review, the MPM disclosure approach, and oversight of the FY2027 restatement and FY2028 timetable.
-18. Slide 15 shows the next steps with dates and owners, consistent with the paper and manual.
+16. Speaker notes are included and support the 20-minute presentation, leaving time for questions.
+17. Slide 15 lists each committee decision: the classification judgements, the EBITDA option (A or B), the loan agreement review, the MPM disclosure approach, and oversight of the FY2027 restatement and FY2028 timetable.
+18. Slide 16 shows the next steps with dates and owners, consistent with the paper and manual.
+19. Slide 14 shows the key risks, each with its impact, owner and date.
 
 ## 6- Graded areas
 
